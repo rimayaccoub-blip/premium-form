@@ -39,10 +39,6 @@ p{margin:0}bdi{unicode-bidi:isolate}
 .facts div+div{border-right:1px solid var(--line)}
 .facts b{font-family:var(--display);font-size:1.15rem;color:var(--gold-hi);white-space:nowrap}
 .facts span{font-size:.92rem;color:var(--muted)}
-.offer{display:flex;flex-direction:column;align-items:center;gap:2px;width:100%;max-width:560px;padding:18px 16px;border:1px solid var(--gold);border-radius:14px;background:linear-gradient(180deg,#211a0f,#14100a)}
-.offer .tag{font-family:var(--display);font-weight:700;font-size:1.15rem;color:#1d1406;background:linear-gradient(180deg,var(--gold-hi),var(--gold));border-radius:999px;padding:3px 22px;margin-bottom:6px}
-.offer .line{display:flex;align-items:baseline;justify-content:center;gap:14px;flex-wrap:wrap}
-.offer .now{font-family:var(--display);font-weight:700;font-size:2.5rem;line-height:1.2;color:var(--gold-hi)}
 s{color:#b5a58a;font-size:1.2rem}
 .cta{display:block;width:100%;max-width:440px;margin-inline:auto;background:linear-gradient(180deg,#f6dd9c,#d3a548 75%);color:#1d1406;text-decoration:none;text-align:center;font-family:var(--display);font-weight:700;font-size:1.5rem;line-height:1.4;padding:17px 30px;border-radius:14px;box-shadow:0 12px 40px -12px rgba(216,177,96,.65);transition:transform .2s ease,box-shadow .2s ease}
 .cta:hover{transform:translateY(-2px);box-shadow:0 16px 48px -10px rgba(216,177,96,.85)}
@@ -97,7 +93,8 @@ details{border-top:1px solid var(--line);padding-block:16px}summary{cursor:point
 footer{padding-block:30px 110px;text-align:center;font-size:.92rem;color:var(--muted)}
 .bar{position:fixed;inset:auto 0 0 0;z-index:20;display:none;align-items:center;justify-content:space-between;gap:14px;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(11,9,7,.95);border-top:1px solid var(--gold-lo)}
 .bar .cta{width:auto;margin:0;font-size:1.15rem;padding:10px 24px;border-radius:12px}
-.bar p{line-height:1.35;font-size:.9rem;color:var(--muted)}.bar b{display:block;font-family:var(--display);font-size:1.3rem;color:var(--gold-hi)}
+.bar .cta:only-child{width:100%;max-width:none}
+.bar p{line-height:1.35;font-size:1.05rem;color:var(--gold-hi)}.bar b{display:block;font-family:var(--display);font-size:1.3rem;color:var(--gold-hi)}
 @media(max-width:700px){section{padding-block:34px}.bar{display:flex}.bar[data-off]{display:none}
 .gets,.results,.proof{grid-template-columns:minmax(0,1fr)}.intro,.about{grid-template-columns:minmax(0,1fr);justify-items:center}.rima-photo{width:150px}.about img{width:200px}.intro{text-align:center}.vids{grid-template-columns:minmax(0,280px)}.hall img{aspect-ratio:16/9}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cta{transition:none}}
@@ -116,11 +113,7 @@ footer{padding-block:30px 110px;text-align:center;font-size:.92rem;color:var(--m
     <div><b><bdi>9:00</bdi> حتى <bdi>15:00</bdi></b><span>شامل ضيافة</span></div>
     <div><b>الناصرة</b><span>العنوان للمسجلين</span></div>
   </div>
-  <div class="offer">
-    <span class="tag js-early">سعر مخفض حتى <bdi>5.12</bdi></span>
-    <p class="line"><b class="now"><bdi>470 ₪</bdi></b><span class="js-early">بدل <s><bdi>590 ₪</bdi></s></span></p>
-    <p class="note">أو دفعتين <bdi class="pay-mini" dir="ltr">2 × 235 ₪</bdi></p>
-  </div>
+  <p class="deadline js-early">سعر مخفض حتى <bdi>5.12</bdi></p>
   <a class="cta" href="#price">احجز/ي مكانك</a>
 </section>
 
@@ -262,7 +255,7 @@ footer{padding-block:30px 110px;text-align:center;font-size:.92rem;color:var(--m
 <footer>ريما يعقوب | استراتيجية وتطوير الأعمال</footer>
 </div>
 
-<div class="bar"><p><b class="now"><bdi>470 ₪</bdi></b><span class="js-early">سعر مخفض حتى <bdi>5.12</bdi></span></p><a class="cta" href="#price">احجز/ي مكانك</a></div>
+<div class="bar"><p class="js-early">سعر مخفض حتى <bdi>5.12</bdi></p><a class="cta" href="#price">احجز/ي مكانك</a></div>
 
 <script>
 (function(){
@@ -273,7 +266,7 @@ footer{padding-block:30px 110px;text-align:center;font-size:.92rem;color:var(--m
   function all(q,f){document.querySelectorAll(q).forEach(f)}
   all('.js-early',function(e){e.remove()});
   all('.now',function(e){e.innerHTML='<bdi>590 ₪</bdi>'});
-  all('.pay-num,.pay-mini',function(e){e.textContent='2 × 295 ₪'});
+  all('.pay-num',function(e){e.textContent='2 × 295 ₪'});
   var late=box.getAttribute('data-late-link');
   if(late) box.querySelectorAll('a.cta').forEach(function(a){a.href=late});
 })();
