@@ -315,12 +315,12 @@ h2::after{content:"";display:block;width:48px;height:1px;background:var(--gold);
   <p class="disclaimer">النتائج بتختلف من بزنس لبزنس وبتعتمد على التنفيذ.</p>
 </section>
 
-<section id="price" data-late-link="https://mrng.to/UYhfahwbk3">
+<section id="price">
   <div class="pricebox">
     <h2 style="margin:0">احجز/ي مكانك</h2>
     <p class="pay"><span>دفعتين</span><bdi class="pay-num" dir="ltr">2 × 235 ₪</bdi></p>
     <p class="total">المجموع <b class="now"><bdi>470 ₪</bdi></b> <s><bdi>590 ₪</bdi></s></p>
-    <p class="note">سعر التسجيل المبكر حتى <bdi>3.12</bdi>، وبعدها <bdi>590 ₪</bdi></p>
+    <p class="note">سعر التسجيل المبكر</p>
     <ul><li>يوم عملي كامل</li><li>ضيافة</li><li>ملف عمل مطبوع</li><li>استمارة تحضير قبل اليوم</li></ul>
     <a class="cta" href="https://mrng.to/jv60Vs5GW7" target="_blank" rel="noopener">للدفع والتسجيل</a>
     <p class="note">بعد الدفع منتواصل معك على الواتساب مع كل التفاصيل والعنوان.</p>
@@ -337,21 +337,6 @@ h2::after{content:"";display:block;width:48px;height:1px;background:var(--gold);
 
 <footer>ريما يعقوب | استراتيجية وتطوير الأعمال</footer>
 </div>
-
-<script>
-// after the early-bird deadline (end of 3.12, Israel time) show the full price
-(function(){
-  var deadline=new Date('2026-12-04T00:00:00+02:00');
-  if(new Date()<deadline) return;
-  var box=document.getElementById('price'); if(!box) return;
-  var now=box.querySelector('.now'); if(now) now.innerHTML='<bdi>590 ₪</bdi>';
-  box.querySelectorAll('.total s').forEach(function(e){e.remove()});
-  var pay=box.querySelector('.pay-num'); if(pay) pay.textContent='2 × 295 ₪';
-  box.querySelectorAll('.note').forEach(function(n){ if(n.textContent.indexOf('3.12')>-1) n.remove(); });
-  var late=box.getAttribute('data-late-link');
-  if(late) box.querySelectorAll('a.cta').forEach(function(a){a.href=late});
-})();
-</script>
 
 </body>
 </html>
