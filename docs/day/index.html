@@ -6,24 +6,19 @@
 <title>Aesthetic &amp; Therapy Mastery Day | عيادة مليانة ومربحة</title>
 <meta name="description" content="يوم عملي تطبيقي لأصحاب وصاحبات العيادات والمراكز العلاجية، الخميس 10.12 في الناصرة.">
 <meta property="og:title" content="Aesthetic &amp; Therapy Mastery Day | عيادة مليانة ومربحة">
-<meta property="og:description" content="ابني بصمتك العلاجية في مركزك.. وعيادة مليانة بدون إعلانات يومية. الخميس 10.12، الناصرة.">
+<meta property="og:description" content="ابني بصمتك العلاجية في مركزك.. وعيادة مليانة بدون إعلانات يومية مرهقة. الخميس 10.12، الناصرة.">
 <meta property="og:image" content="https://rimayaccoub-blip.github.io/premium-form/day/assets/hall-people.jpg">
 <meta property="og:type" content="website">
 <style>body{margin:0}img{max-width:100%}</style>
 
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Noto+Kufi+Arabic:wght@400;500&display=swap">
 <style>
-/* layout: dark espresso hero and closing invitation, nude body with champagne hairlines; event-invitation column, thin gold frame on the hero, agenda as a timetable, proof as a mixed row */
-:root{
-  --bg:#f3ebe3; --paper:#fbf7f2; --ink:#2a211c; --muted:#7a675b; --line:#e0d1c1; --gold:#b38d55; --gold-ink:#86643a; --gold-soft:#ece0d0;
-  --night:#1d1713; --night-2:#2a221c; --night-ink:#f2e8db; --night-muted:#bfae9c; --champagne:#d8bd8c;
+/* layout: white page with gold hairlines; hero text and button first, then what we build, then small photo */
+:root{color-scheme:light;
+  --bg:#ffffff; --paper:#ffffff; --ink:#2b2418; --muted:#675d4c; --line:#ecdfc2; --gold:#c69a3f; --gold-ink:#86611c; --gold-soft:#fcf7ea;
+  --night:#ffffff; --night-2:#fcf7ea; --night-ink:#2b2418; --night-muted:#675d4c; --champagne:#c69a3f;
   --display:"El Messiri","Noto Kufi Arabic",Tahoma,sans-serif; --body:"Noto Kufi Arabic",Tahoma,sans-serif; --latin:"Cormorant Garamond",Georgia,serif;
 }
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --bg:#171310; --paper:#211b17; --ink:#efe5d8; --muted:#b0a090; --line:#3a3029; --gold:#d2b07a; --gold-ink:#e0c391; --gold-soft:#2e251d;
-  --night:#0f0c0a; --night-2:#1c1713; --night-ink:#f2e8db; --night-muted:#bfae9c; --champagne:#dcc293; color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#171310; --paper:#211b17; --ink:#efe5d8; --muted:#b0a090; --line:#3a3029; --gold:#d2b07a; --gold-ink:#e0c391; --gold-soft:#2e251d;
-  --night:#0f0c0a; --night-2:#1c1713; --night-ink:#f2e8db; --night-muted:#bfae9c; --champagne:#dcc293; color-scheme:dark}
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--ink);font-family:var(--body);direction:rtl;line-height:1.8;font-size:16px}
 .wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
@@ -188,6 +183,23 @@ h2::after{content:"";display:block;width:48px;height:1px;background:var(--gold);
 .frame.stacked>*{animation:heroIn2 .9s ease both}
 .frame.stacked>*:nth-child(2){animation-delay:.12s}.frame.stacked>*:nth-child(3){animation-delay:.24s}.frame.stacked>*:nth-child(n+4){animation-delay:.36s}
 @media (prefers-reduced-motion:reduce){.frame.stacked>*{animation:none}}
+
+/* white and gold */
+.frame,.pricebox,.feature{box-shadow:0 18px 50px -34px rgba(134,97,28,.55)}
+.frame .brand,.feature .eyebrow{color:var(--gold-ink)}
+.feature-num,.pricebox .now{color:var(--gold-ink)}
+.gets b{color:var(--gold-ink)}
+.frame h1{font-size:clamp(1.7rem,6vw,2.6rem)}
+.cta,.frame .cta,.pricebox .cta{background:linear-gradient(180deg,#e6c068,#cf9f3c);color:#2a1d05;font-weight:700;font-size:1.4rem;line-height:1.4;padding:18px 48px;border-radius:999px;border:1px solid #b58527;box-shadow:0 14px 30px -10px rgba(181,133,39,.75);width:100%;max-width:400px;text-align:center}
+.cta:hover{box-shadow:0 18px 34px -10px rgba(181,133,39,.9)}
+.cta:focus-visible,.frame .cta:focus-visible,.pricebox .cta:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.cta-row{margin-top:22px;text-align:center}
+.rima-photo{display:block;width:150px;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;margin:0 auto 22px;border:1px solid var(--gold);padding:5px;background:#fff}
+.hall{max-width:480px;margin-inline:auto}
+.pay{display:flex;flex-direction:column;align-items:center;gap:2px;font-family:var(--display);font-size:1.15rem}
+.pay-num{font-size:clamp(2.9rem,13vw,4.2rem);font-weight:700;line-height:1.2;color:var(--gold-ink)}
+.total{font-size:1.1rem;color:var(--muted)}
+.total .now{font-family:var(--display);font-size:1.4rem}
 </style>
 
 </head>
@@ -197,19 +209,12 @@ h2::after{content:"";display:block;width:48px;height:1px;background:var(--gold);
 <section class="hero">
   <div class="frame stacked">
     <div class="brand">Aesthetic &amp; Therapy Mastery Day</div>
-    <h1>ابني بصمتك العلاجية في مركزك.. وعيادة مليانة بدون إعلانات يومية</h1>
-    <img class="hero-photo" src="assets/rima-hero.jpg" alt="ريما يعقوب">
+    <h1>ابني بصمتك العلاجية في مركزك.. وعيادة مليانة بدون إعلانات يومية مرهقة</h1>
     <p class="muted">يوم عملي تطبيقي لأصحاب وصاحبات العيادات والمراكز العلاجية والأخصائيين</p>
     <div class="when"><span>الخميس <bdi>10.12</bdi></span><span><bdi>9:00</bdi> حتى <bdi>15:00</bdi></span><span>الناصرة</span><span>شامل ضيافة</span></div>
     <p class="note venue">يرسل عنوان المكان للمسجلين لاحقا</p>
     <a class="cta" href="#price">احجز/ي مكانك</a>
   </div>
-</section>
-
-<section>
-  <p class="lead">نحن نعلم أن شغفك الحقيقي هو مساعدة عملائك وتقديم أفضل رعاية علاجية، وليس قضاء وقتك في القلق بشأن التسويق أو دفع ميزانيات ضخمة للإعلانات.</p>
-  <p class="lead" style="margin-top:12px">لذلك بنينا يوما واحدا عمليا، تخرج/ين منه بأدوات جاهزة تشتغل/ين فيها من تاني يوم.</p>
-  <figure class="hall"><img src="assets/hall-people.jpg" alt="أصحاب مراكز يتحاورون حول طاولات في قاعة اللقاء"></figure>
 </section>
 
 <section>
@@ -223,6 +228,14 @@ h2::after{content:"";display:block;width:48px;height:1px;background:var(--gold);
     <li><b>5</b><div><h3>ملف عمل مطبوع خاص بمركزك</h3><p class="muted">كل ما نبنيه خلال اليوم بين يديك، جاهز للتطبيق من صباح اليوم التالي.</p></div></li>
   </ul>
   <p class="note" style="margin-top:18px">يصلك البرنامج التفصيلي لليوم بعد التسجيل.</p>
+  <p class="cta-row"><a class="cta" href="#price">احجز/ي مكانك</a></p>
+</section>
+
+<section>
+  <img class="rima-photo" src="assets/rima-hero.jpg" alt="ريما يعقوب">
+  <p class="lead">نحن نعلم أن شغفك الحقيقي هو مساعدة عملائك وتقديم أفضل رعاية علاجية، وليس قضاء وقتك في القلق بشأن التسويق أو دفع ميزانيات ضخمة للإعلانات.</p>
+  <p class="lead" style="margin-top:12px">لذلك بنينا يوما واحدا عمليا، تخرج/ين منه بأدوات جاهزة تشتغل/ين فيها من تاني يوم.</p>
+  <figure class="hall"><img src="assets/hall-people.jpg" alt="أصحاب مراكز يتحاورون حول طاولات في قاعة اللقاء"></figure>
 </section>
 
 <section>
@@ -305,8 +318,8 @@ h2::after{content:"";display:block;width:48px;height:1px;background:var(--gold);
 <section id="price" data-late-link="https://mrng.to/UYhfahwbk3">
   <div class="pricebox">
     <h2 style="margin:0">احجز/ي مكانك</h2>
-    <div class="pricetag"><span class="now"><bdi>470 ₪</bdi></span><s><bdi>590 ₪</bdi></s></div>
-    <p class="split">أو بدفعتين: <bdi>2 × 235 ₪</bdi></p>
+    <p class="pay"><span>دفعتين</span><bdi class="pay-num" dir="ltr">2 × 235 ₪</bdi></p>
+    <p class="total">المجموع <b class="now"><bdi>470 ₪</bdi></b> <s><bdi>590 ₪</bdi></s></p>
     <p class="note">سعر التسجيل المبكر حتى <bdi>3.12</bdi>، وبعدها <bdi>590 ₪</bdi></p>
     <ul><li>يوم عملي كامل</li><li>ضيافة</li><li>ملف عمل مطبوع</li><li>استمارة تحضير قبل اليوم</li></ul>
     <a class="cta" href="https://mrng.to/jv60Vs5GW7" target="_blank" rel="noopener">للدفع والتسجيل</a>
@@ -332,8 +345,8 @@ h2::after{content:"";display:block;width:48px;height:1px;background:var(--gold);
   if(new Date()<deadline) return;
   var box=document.getElementById('price'); if(!box) return;
   var now=box.querySelector('.now'); if(now) now.innerHTML='<bdi>590 ₪</bdi>';
-  box.querySelectorAll('.pricetag s').forEach(function(e){e.remove()});
-  var split=box.querySelector('.split'); if(split) split.innerHTML='أو بدفعتين: <bdi>2 × 295 ₪</bdi>';
+  box.querySelectorAll('.total s').forEach(function(e){e.remove()});
+  var pay=box.querySelector('.pay-num'); if(pay) pay.textContent='2 × 295 ₪';
   box.querySelectorAll('.note').forEach(function(n){ if(n.textContent.indexOf('3.12')>-1) n.remove(); });
   var late=box.getAttribute('data-late-link');
   if(late) box.querySelectorAll('a.cta').forEach(function(a){a.href=late});
