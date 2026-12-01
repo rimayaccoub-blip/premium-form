@@ -72,13 +72,15 @@ s{color:#b5a58a;font-size:1.2rem}
 .stats{display:flex;gap:40px;flex-wrap:wrap;margin-top:8px}.stats div{display:flex;flex-direction:column}
 .stats b{font-family:var(--display);font-size:2.2rem;color:var(--gold-hi);line-height:1.2}.stats span{font-size:.95rem;color:var(--muted)}
 .results{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-bottom:24px;align-items:start}
+.col{display:flex;flex-direction:column;gap:24px}.results .quote-card{margin:0 auto}.results>.feature{align-self:start}
 .feature{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:30px 24px;text-align:center;display:flex;flex-direction:column;gap:8px;align-items:center;justify-content:center}
 .feature-who{font-family:var(--display);font-size:1.15rem}
 .feature-num{font-family:var(--display);font-weight:700;font-size:clamp(1.9rem,5.6vw,2.4rem);color:var(--gold-hi);line-height:1.35;display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:center}
 .feature-num .arrow{font-size:.7em;color:var(--gold)}
 .feature-when{font-family:var(--display);font-size:1.1rem}
 .feature img{width:100%;max-width:400px;height:auto;border-radius:10px}
-.proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:start}
+.feature-when b{color:var(--gold-hi);font-size:1.4rem;margin-inline-start:6px}
+.proof{max-width:700px;margin-inline:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
 .case{display:flex;flex-direction:column;gap:12px}.case img,.quote-card img{width:100%;border-radius:10px;display:block}
 .quote-card{max-width:400px;margin:0 auto 30px;text-align:center;display:flex;flex-direction:column;gap:8px}
 .disclaimer{font-size:.92rem;color:var(--muted);margin-top:22px}
@@ -195,6 +197,7 @@ footer{padding-block:30px 110px;text-align:center;font-size:.92rem;color:var(--m
 <section>
   <h2>شو صار مع أصحاب مراكز اشتغلنا سوا</h2>
   <div class="results">
+  <div class="col">
   <div class="feature">
     <p class="eyebrow">عيادة طبيب تجميل</p>
     <p class="feature-who">طبيب بخبرة نحو <bdi>15</bdi> سنة</p>
@@ -202,26 +205,26 @@ footer{padding-block:30px 110px;text-align:center;font-size:.92rem;color:var(--m
     <p class="feature-when">خلال شهر واحد</p>
     <p class="muted">تركيز على العلاجات اللي بتربح، أسعار جديدة، وشغل على الإقفال بالاستشارة.</p>
   </div>
-  <div class="feature journey">
-    <p class="eyebrow">مركز علاجات</p>
-    <p class="feature-who">معدل الدخل الشهري قبل المرافقة</p>
-    <div class="feature-num"><bdi>7,183 ₪</bdi></div>
-    <p class="feature-when">بعد المرافقة، رسالة من صاحبة المركز</p>
-    <img src="assets/proof-center-1.jpg" alt="رسالة واتساب: طلع الشهر هذا 23370" loading="lazy">
-    <p class="feature-when">والشهر اللي بعده</p>
-    <img src="assets/proof-center-2.jpg" alt="رسالة واتساب: هذا الشهر الحمد لله وبفضله سكرت 24,610" loading="lazy">
-    <p class="muted">بدون أجهزة جديدة. رتبنا الخدمات، التشخيص، الخطة والمتابعة.</p>
-  </div>
-  </div>
   <div class="quote-card">
     <img src="assets/feedback-nagham.jpg" alt="رسالة شكر من د. نغم: تجربتي معك بتنطبق عليها جملة التوجه بالوقت الصح للانسان الصح">
     <p><b>د. نغم</b></p>
   </div>
+  </div>
+  <div class="feature journey">
+    <p class="eyebrow">مركز علاجات</p>
+    <p class="feature-who">معدل الدخل الشهري قبل المرافقة</p>
+    <div class="feature-num"><bdi>7,183 ₪</bdi></div>
+    <p class="feature-who">مع المرافقة، مبيعات 3 أشهر ورا بعض</p>
+    <p class="feature-when">الشهر الأول <b><bdi>23,370 ₪</bdi></b></p>
+    <img src="assets/proof-center-1.jpg" alt="رسالة واتساب: طلع الشهر هذا 23370" loading="lazy">
+    <p class="feature-when">الشهر الثاني <b><bdi>27,700 ₪</bdi></b></p>
+    <img src="assets/proof-center-month2.jpg" alt="رسالة واتساب من ريما: 27,700 هاد الشهر، هاد الشهر الثاني" loading="lazy">
+    <p class="feature-when">الشهر الثالث <b><bdi>24,610 ₪</bdi></b></p>
+    <img src="assets/proof-center-2.jpg" alt="رسالة واتساب: هذا الشهر الحمد لله وبفضله سكرت 24,610" loading="lazy">
+    <p class="muted">بدون أجهزة جديدة. رتبنا الخدمات، التشخيص، الخطة والمتابعة.</p>
+  </div>
+  </div>
   <div class="proof">
-    <div class="case">
-      <h3>صاحبة مركز طب بديل</h3>
-      <img src="assets/proof-27700.jpg" alt="محادثة واتساب: 27,700 هاد الشهر">
-    </div>
     <div class="case">
       <h3>من بيع جلسة بجلسة.. لرزم</h3>
       <img src="assets/proof-packages.jpg" alt="رسالة واتساب: حاليا صرت بايعة رزمتين 9 جلسات">
