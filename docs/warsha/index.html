@@ -111,10 +111,10 @@ bdi{unicode-bidi:isolate}
 .band{background:var(--wine);color:#F6E3DF;padding:42px 0;text-align:center;border-top:1px solid rgba(201,163,94,.35)}
 .band h3{font-size:clamp(20px,2.6vw,26px);margin-bottom:16px;color:#fff}
 .band h3 .gl{border-bottom:2px solid var(--gold)}
-.reg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:10px;max-width:880px;margin:0 auto;background:#fff;border-radius:16px;padding:10px}
+.reg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:880px;margin:0 auto;background:#fff;border-radius:16px;padding:10px}
 .reg input{font:inherit;font-size:16px;border:1.5px solid var(--line);border-radius:10px;padding:13px 14px;background:var(--paper);color:var(--ink);width:100%}
 .reg input:focus{outline:none;border-color:var(--wine3)}
-.reg button{margin:0;border-radius:10px;padding:13px 26px;font-size:17px;box-shadow:none;background:var(--wine2);color:#fff}
+.reg button{grid-column:1/-1;margin:0;border-radius:10px;padding:13px 26px;font-size:17px;box-shadow:none;background:var(--wine2);color:#fff}
 .reg button:hover{background:var(--wine);transform:none}
 .consent{display:flex;gap:8px;justify-content:center;align-items:center;font-size:13px;color:#D9B9B5;margin-top:12px}
 .done{display:none;background:#fff;color:var(--ink);border-radius:16px;padding:20px;max-width:880px;margin:0 auto;font-weight:700}
@@ -127,12 +127,16 @@ bdi{unicode-bidi:isolate}
 .mirror{text-align:center;background:var(--paper)}
 .mirror p{margin-inline:auto}
 .months{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:24px}
-.mo{background:#fff;border-radius:16px;padding:12px 14px 14px;box-shadow:0 8px 24px rgba(78,18,32,.07);width:128px}
+.mo{background:#fff;border-radius:16px;padding:14px 14px 16px;box-shadow:0 8px 24px rgba(78,18,32,.07);width:150px}
 .mo b{display:block;font-weight:800}
 .mo small{display:block;color:var(--mut);font-size:12.5px}
 .mo .g{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;margin-top:8px}
 .mo .g i{height:8px;border-radius:2px;background:var(--line)}
 .mo .g i.on{background:var(--wine2)}
+.mo .ic{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;margin:0 auto 6px;background:var(--blush);color:var(--wine2);font-weight:900}
+.mo.next{background:var(--wine);color:#fff}
+.mo.next small{color:#EBCFCB}
+.mo.next .ic{background:var(--gold);color:var(--wine)}
 .punch{margin:28px auto 0;max-width:720px;background:var(--wine);color:#fff;border-radius:18px;padding:22px 28px;font-size:clamp(19px,2.3vw,24px);font-weight:900;line-height:1.5}
 .punch em{font-style:normal;display:block;margin-top:6px;font-size:.72em;font-weight:500;color:#EBCFCB;line-height:1.7}
 
@@ -309,12 +313,13 @@ footer{padding:24px 0;text-align:center;color:#C9A9A6;font-size:14px;background:
 
 <div class="band" id="reg">
   <div class="wrap">
-    <h3>3 تفاصيل، ومكانك على الخريطة محجوز. <span class="gl">مجانًا.</span></h3>
+    <h3>4 تفاصيل، ومكانك على الخريطة محجوز. <span class="gl">مجانًا.</span></h3>
     <form id="regform" novalidate>
       <div class="reg">
         <input id="f-name" name="name" placeholder="الاسم" autocomplete="name" required>
         <input id="f-phone" name="phone" type="tel" placeholder="التلفون (واتساب)" autocomplete="tel" required>
         <input id="f-email" name="email" type="email" placeholder="الإيميل" autocomplete="email" required>
+        <input id="f-service" name="service" placeholder="شو الخدمة اللي بتقدميها؟" required>
         <button class="btn" type="submit">سجليني ←</button>
       </div>
       <label class="consent"><input type="checkbox" id="f-ok" checked> موافقة على استلام رابط الورشة ومحتوى من ريما يعقوب</label>
@@ -376,15 +381,15 @@ footer{padding:24px 0;text-align:center;color:#C9A9A6;font-size:14px;background:
 
 <section class="mirror">
   <div class="wrap">
-    <h2>شهر مليان.. <span class="mk">وشهر فاضي؟</span></h2>
-    <p class="lead">بتشتغلي منيح، الزبائن بيطلعوا مبسوطين، بس ما بتعرفي الشهر الجاي كيف رح يكون. وبفترة الأعياد بيفضى أكثر.</p>
+    <h2>تعلمتي، استثمرتي بحالك، وعندك خبرة. <span class="mk">ودخلك لازم يعكس هاد.</span></h2>
+    <p class="lead">شهادات ودورات، سنين شغل، وزبائن بيطلعوا مبسوطين من عندك. وبرضه آخر الشهر، الدخل لسا مش قد الخبرة اللي بنيتيها.</p>
     <div class="months">
-      <div class="mo"><b>أكتوبر</b><small>مليان</small><div class="g"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div></div>
-      <div class="mo"><b>نوفمبر</b><small>نص نص</small><div class="g"><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i></div></div>
-      <div class="mo"><b>ديسمبر</b><small>فاضي</small><div class="g"><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i></div></div>
-      <div class="mo"><b>يناير</b><small>بإيدك</small><div class="g"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+      <div class="mo ok"><span class="ic">✓</span><b>شهادات ودورات</b><small>استثمرتي بحالك</small></div>
+      <div class="mo ok"><span class="ic">✓</span><b>خبرة</b><small>سنين شغل</small></div>
+      <div class="mo ok"><span class="ic">✓</span><b>زبائن مبسوطين</b><small>وبيرجعوا يمدحوكي</small></div>
+      <div class="mo next"><span class="ic">←</span><b>دخل بيعكس هاد</b><small>هون بتبلش الخريطة</small></div>
     </div>
-    <div class="punch">الكالندر المليان مش صدفة.<em>بيجي من خطوات واضحة بتتكرر كل شهر. ولما الطريق واضح، ما بتستني الموسم يعدي.</em></div>
+    <div class="punch">الدخل اللي بيعكس خبرتك مش صدفة.<em>بيجي من طريق واضح بيوصل الزبون من أول سؤال لموعد بالكالندر، وبيتكرر كل شهر.</em></div>
   </div>
 </section>
 
@@ -509,8 +514,8 @@ const form = document.getElementById('regform');
 form.addEventListener('submit', async e => {
   e.preventDefault();
   const v = id => document.getElementById(id).value.trim();
-  const data = { name: v('f-name'), phone: v('f-phone'), email: v('f-email'), consent: document.getElementById('f-ok').checked, source: 'workshop-calendar-17-12', utm: location.search };
-  if (!data.name || !data.phone || !/^\S+@\S+\.\S+$/.test(data.email)) {
+  const data = { name: v('f-name'), phone: v('f-phone'), email: v('f-email'), service: v('f-service'), consent: document.getElementById('f-ok').checked, source: 'workshop-calendar-17-12', utm: location.search };
+  if (!data.name || !data.phone || !data.service || !/^\S+@\S+\.\S+$/.test(data.email)) {
     form.querySelectorAll('input[required]').forEach(i => { i.style.borderColor = i.value.trim() ? '' : '#8A2C40'; });
     return;
   }
