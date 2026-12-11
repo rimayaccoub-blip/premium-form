@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>خريطة الطريق لكالندر مليان | ورشة مجانية مع ريما يعقوب</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta property="og:type" content="website">
+<meta property="og:title" content="خريطة الطريق لكالندر مليان: ورشة مجانية لايف">
+<meta property="og:description" content="5 خطوات لحجوزات بتضاعف دخلك بدل ما تضاعف ساعات عملك. الخميس 17.12، الساعة 19:00، لايف على Zoom.">
+<meta name="description" content="ورشة مجانية لصاحبات الخدمات: 5 خطوات لحجوزات بتضاعف دخلك بدل ما تضاعف ساعات عملك. الخميس 17.12، الساعة 19:00 على Zoom.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Reem+Kufi:wght@600;700&display=swap" rel="stylesheet">
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','914783969729003');fbq('track','PageView');
+</script>
+<!-- End Meta Pixel Code -->
+
+<style>
+/* IDEA a hand-drawn road map: start = today (half-empty calendar), 5 stations, destination = full calendar + steady income
+   COLOUR deep burgundy grounds, blush paper, antique gold for the road, pins and accents
+   TYPE Reem Kufi for the big map-like titles, Cairo for text */
+:root{color-scheme:light;
+  --wine:#4E1220;--wine2:#6B1E2E;--wine3:#8A2C40;--blush:#F6E9E6;--paper:#FBF6F3;--ink:#2A0B13;--mut:#7B5A61;--line:#EAD6D3;
+  --gold:#C9A35E;--gold2:#E7CC92;--rose:#E7B8B6;--max:1100px}
+*{margin:0;padding:0;box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:Cairo,Tahoma,system-ui,sans-serif;line-height:1.8;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:clip}
+.wrap{max-width:var(--max);margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+section{padding:76px 0}
+h1,h2{font-family:"Reem Kufi",Cairo,sans-serif;font-weight:700;line-height:1.25}
+h1{font-size:clamp(42px,6.6vw,74px)}
+h2{font-size:clamp(28px,4vw,44px);margin-bottom:14px}
+h3{font-size:20px;font-weight:800;line-height:1.4}
+p{max-width:62ch}
+.lead{color:var(--mut);font-size:clamp(17px,2vw,20px)}
+.gl{color:var(--gold2)}
+.mk{background:linear-gradient(transparent 60%,var(--rose) 60%);padding:0 2px}
+bdi{unicode-bidi:isolate}
+
+/* top pill */
+.top{position:sticky;top:calc(10px + env(safe-area-inset-top,0px));z-index:60;padding:0 max(3vw,12px);margin-top:10px}
+.pill{max-width:var(--max);margin:0 auto;background:rgba(251,246,243,.95);backdrop-filter:blur(8px);border-radius:100px;box-shadow:0 8px 30px rgba(42,11,19,.18);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 22px 8px 8px}
+.brand{font-weight:900;font-size:16px;letter-spacing:.05em;color:var(--wine)}
+.pill span{color:var(--mut);font-size:15px}
+.pbtn{background:var(--wine2);color:#fff;text-decoration:none;font-weight:800;font-size:15px;border-radius:100px;padding:9px 20px;white-space:nowrap}
+.pbtn:hover{background:var(--wine)}
+
+/* hero */
+.hero{position:relative;margin-top:-62px;padding:112px 0 70px;color:#F8EDEA;overflow:hidden;
+  background:radial-gradient(120% 90% at 85% 0%,#7A2236 0%,#5A1726 45%,#3E0E19 100%)}
+.hero::before{content:"";position:absolute;inset:0;opacity:.16;pointer-events:none;
+  background-image:radial-gradient(circle at 20% 30%,transparent 0 58px,var(--gold) 59px 60px,transparent 61px 90px,var(--gold) 91px 92px,transparent 93px),
+  radial-gradient(circle at 80% 85%,transparent 0 70px,var(--gold) 71px 72px,transparent 73px 110px,var(--gold) 111px 112px,transparent 113px),
+  linear-gradient(var(--gold) 1px,transparent 1px),linear-gradient(90deg,var(--gold) 1px,transparent 1px);
+  background-size:auto,auto,64px 64px,64px 64px}
+.hgrid{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:46px;align-items:center}
+.with{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.08);border:1px solid rgba(231,204,146,.35);border-radius:100px;padding:5px 16px 5px 6px;font-size:15px;font-weight:700}
+.with img{width:34px;height:34px;border-radius:50%;object-fit:cover;object-position:50% 15%}
+.with b{color:var(--gold2)}
+.hero h1{margin-top:18px;color:#fff}
+.hero h1 .gl{display:block}
+.hero .sub{margin-top:14px;font-size:clamp(18px,2.2vw,22px);font-weight:700;color:#F1D9D5}
+.when{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.when span{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;background:rgba(0,0,0,.18);border:1px solid rgba(231,204,146,.25);border-radius:12px;padding:8px 14px;font-weight:700;font-size:15px}
+.when svg{width:18px;height:18px;stroke:var(--gold2);fill:none;stroke-width:2}
+.cd{display:flex;gap:8px;margin-top:14px}
+.cd[hidden]{display:none}
+.cd div{border:1px solid rgba(231,204,146,.35);border-radius:12px;padding:5px 12px;text-align:center;min-width:60px}
+.cd b{display:block;font-size:21px;line-height:1.3;color:var(--gold2);font-variant-numeric:tabular-nums}
+.cd span{font-size:12px;color:#D9B9B5}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--gold);color:var(--ink);border:0;border-radius:14px;padding:16px 32px;font-weight:900;font-size:19px;font-family:inherit;cursor:pointer;transition:.2s;text-decoration:none;margin-top:22px;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+.btn:hover{background:var(--gold2);transform:translateY(-2px)}
+.btn:focus-visible,.pbtn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.btn.w{background:var(--wine2);color:#fff;box-shadow:0 12px 28px rgba(78,18,32,.25)}
+.btn.w:hover{background:var(--wine)}
+
+/* the map */
+.map{position:relative;width:100%;max-width:500px;margin-inline:auto;aspect-ratio:1/1.05;background:#F5E9DF;border-radius:26px;box-shadow:0 30px 70px rgba(0,0,0,.35),inset 0 0 0 1px rgba(201,163,94,.5);overflow:hidden;color:var(--ink)}
+.map>svg{position:absolute;inset:0;width:100%;height:100%}
+.map .road{fill:none;stroke:var(--wine2);stroke-width:4;stroke-dasharray:2 11;stroke-linecap:round}
+.map .roadbg{fill:none;stroke:#EAD2BE;stroke-width:22;stroke-linecap:round}
+.pin{position:absolute;transform:translate(-50%,-50%);width:34px;height:34px;border-radius:50%;background:var(--wine2);color:var(--gold2);font-weight:900;font-size:15px;display:grid;place-items:center;box-shadow:0 0 0 4px #F5E9DF,0 6px 14px rgba(78,18,32,.35);z-index:2}
+.tag{position:absolute;z-index:3;background:#fff;border-radius:12px;padding:8px 12px;box-shadow:0 10px 24px rgba(78,18,32,.16);font-size:12.5px;line-height:1.45;font-weight:800}
+.tag small{display:block;font-weight:600;color:var(--mut);font-size:11.5px}
+.t-start{right:5%;bottom:4%}
+.t-end{left:4%;top:4%;width:46%;padding:12px}
+.t-end .h{display:flex;align-items:center;gap:6px;color:var(--wine2)}
+.t-end .h svg{width:16px;height:16px;fill:var(--gold)}
+.mini{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;margin-top:8px}
+.mini i{height:9px;border-radius:3px;background:var(--wine2)}
+.mini i:nth-child(3n){background:var(--wine3)}
+.inc{direction:ltr;display:flex;align-items:flex-end;gap:4px;height:34px;margin-top:8px;border-bottom:1px solid var(--line)}
+.inc i{flex:1;background:var(--gold);border-radius:3px 3px 0 0}
+.coins{position:absolute;z-index:2}
+.coins i{display:block;width:30px;height:9px;border-radius:50%;background:linear-gradient(var(--gold2),var(--gold));box-shadow:0 1px 0 #9C7A38;margin-top:-3px}
+@media(prefers-reduced-motion:no-preference){
+  .map .road{stroke-dashoffset:300;animation:walk 6s linear infinite}
+  .pin{animation:drop .5s cubic-bezier(.3,1.6,.5,1) both}
+  .inc i{transform-origin:bottom;animation:up .8s ease-out both}
+}
+@keyframes walk{to{stroke-dashoffset:0}}
+@keyframes drop{from{transform:translate(-50%,-140%);opacity:0}}
+@keyframes up{from{transform:scaleY(0)}}
+
+/* registration band */
+.band{background:var(--wine);color:#F6E3DF;padding:42px 0;text-align:center;border-top:1px solid rgba(201,163,94,.35)}
+.band h3{font-size:clamp(20px,2.6vw,26px);margin-bottom:16px;color:#fff}
+.band h3 .gl{border-bottom:2px solid var(--gold)}
+.reg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:10px;max-width:880px;margin:0 auto;background:#fff;border-radius:16px;padding:10px}
+.reg input{font:inherit;font-size:16px;border:1.5px solid var(--line);border-radius:10px;padding:13px 14px;background:var(--paper);color:var(--ink);width:100%}
+.reg input:focus{outline:none;border-color:var(--wine3)}
+.reg button{margin:0;border-radius:10px;padding:13px 26px;font-size:17px;box-shadow:none;background:var(--wine2);color:#fff}
+.reg button:hover{background:var(--wine);transform:none}
+.consent{display:flex;gap:8px;justify-content:center;align-items:center;font-size:13px;color:#D9B9B5;margin-top:12px}
+.done{display:none;background:#fff;color:var(--ink);border-radius:16px;padding:20px;max-width:880px;margin:0 auto;font-weight:700}
+.sent .reg,.sent .consent{display:none}
+.sent .done{display:block}
+.done .dn{display:block;font-weight:500;color:var(--mut);margin:6px 0 14px}
+.done .wa{display:inline-block;background:#25D366;color:#fff;border-radius:999px;padding:13px 26px;font-weight:800;text-decoration:none}
+
+/* mirror */
+.mirror{text-align:center;background:var(--paper)}
+.mirror p{margin-inline:auto}
+.months{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:24px}
+.mo{background:#fff;border-radius:16px;padding:12px 14px 14px;box-shadow:0 8px 24px rgba(78,18,32,.07);width:128px}
+.mo b{display:block;font-weight:800}
+.mo small{display:block;color:var(--mut);font-size:12.5px}
+.mo .g{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;margin-top:8px}
+.mo .g i{height:8px;border-radius:2px;background:var(--line)}
+.mo .g i.on{background:var(--wine2)}
+.punch{margin:28px auto 0;max-width:720px;background:var(--wine);color:#fff;border-radius:18px;padding:22px 28px;font-size:clamp(19px,2.3vw,24px);font-weight:900;line-height:1.5}
+.punch em{font-style:normal;display:block;margin-top:6px;font-size:.72em;font-weight:500;color:#EBCFCB;line-height:1.7}
+
+/* the road: 5 stations */
+.steps{background:var(--blush);position:relative;overflow:hidden}
+.road2{position:relative;margin-top:34px}
+.road2::before{content:"";position:absolute;top:0;bottom:0;right:50%;width:0;border-right:3px dotted var(--wine3);transform:translateX(50%)}
+.st{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 70px minmax(0,1fr);align-items:center;margin-bottom:18px}
+.st .card{background:#fff;border-radius:20px;padding:20px 24px;box-shadow:0 12px 30px rgba(78,18,32,.08)}
+.st .card .k{font-size:13px;font-weight:800;color:var(--gold);letter-spacing:.02em}
+.st .card h3{font-size:clamp(19px,2.3vw,23px);margin:2px 0 4px}
+.st .card p{color:var(--mut);font-size:16px}
+.st .dot{grid-column:2;justify-self:center;width:48px;height:48px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--wine2);display:grid;place-items:center;box-shadow:0 0 0 6px var(--blush),0 8px 18px rgba(78,18,32,.3)}
+.st .dot b{transform:rotate(45deg);color:var(--gold2);font-weight:900;font-size:17px}
+.st:nth-child(odd) .card{grid-column:1;grid-row:1}
+.st:nth-child(even) .card{grid-column:3;grid-row:1}
+.st .dot{grid-row:1}
+.dest{position:relative;margin:30px auto 0;max-width:640px;background:var(--wine);color:#fff;border-radius:24px;padding:26px 28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:center;box-shadow:0 24px 50px rgba(78,18,32,.3)}
+.dest .flag{font-size:13px;font-weight:800;color:var(--gold2)}
+.dest h3{font-family:"Reem Kufi",Cairo,sans-serif;font-size:clamp(22px,2.8vw,28px);font-weight:700;margin-top:4px}
+.dest p{color:#EBCFCB;font-size:15px;margin-top:6px}
+.dest .vis{background:rgba(255,255,255,.07);border:1px solid rgba(231,204,146,.3);border-radius:16px;padding:14px}
+.dest .mini i{background:var(--gold)}
+.dest .mini i:nth-child(3n){background:var(--gold2)}
+.dest .inc{border-color:rgba(231,204,146,.3)}
+.dest .inc i{background:var(--rose)}
+.dest .vl{display:flex;justify-content:space-between;font-size:11.5px;color:#D9B9B5;margin-top:6px}
+
+.fit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:40px}
+.fbox{border-radius:20px;padding:22px 24px;background:#fff;box-shadow:0 10px 30px rgba(78,18,32,.06)}
+.fbox.no{background:transparent;border:1.5px dashed var(--rose);box-shadow:none}
+.fbox ul{list-style:none;margin-top:6px}
+.fbox li{padding:8px 0;border-bottom:1px solid var(--line);display:flex;gap:10px}
+.fbox li:last-child{border:0}
+.fbox li::before{content:"✓";color:var(--wine3);font-weight:900}
+.fbox.no li::before{content:"✕";color:#A58489}
+
+/* proofs */
+.proofs{padding:54px 0 58px;overflow:hidden;background:var(--paper)}
+.proofs h2{text-align:center;font-size:clamp(24px,3.2vw,34px)}
+.mq{display:flex;gap:16px;width:max-content;animation:mq 60s linear infinite;margin-top:22px;direction:ltr}
+.mq:hover{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(50%)}}
+@media(prefers-reduced-motion:reduce){.mq{animation:none;flex-wrap:wrap;width:auto;justify-content:center}}
+.bub{direction:rtl;width:320px;flex-shrink:0;background:#fff;border:1px solid var(--line);color:var(--ink);border-radius:16px;padding:14px 16px;font-size:15px;line-height:1.75;box-shadow:0 8px 20px rgba(78,18,32,.06)}
+.bub .who{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mut);margin-bottom:6px}
+.bub .who i{width:26px;height:26px;border-radius:50%;background:var(--wine2);display:inline-block}
+.bub u{text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:4px}
+
+/* my story */
+.mystory{background:var(--paper)}
+.mystory .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:44px;align-items:center}
+.mystory .ph{position:relative;isolation:isolate}
+.mystory .ph img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:26px;box-shadow:0 24px 50px rgba(78,18,32,.22)}
+.mystory .ph::after{content:"";position:absolute;inset:14px -14px -14px 14px;border:2px solid var(--gold);border-radius:26px;z-index:-1}
+.mystory .ph .badge{position:absolute;bottom:18px;right:18px;left:18px;background:rgba(62,14,25,.9);color:#fff;border-radius:16px;padding:12px 16px;display:flex;justify-content:space-around;text-align:center}
+.mystory .ph .badge b{display:block;font-size:24px;color:var(--gold2);font-weight:900;line-height:1.1}
+.mystory .ph .badge span{font-size:12.5px;color:#EBCFCB}
+.mystory .eyb{font-size:13px;font-weight:800;color:var(--gold);letter-spacing:.04em}
+.mystory h2{margin-top:4px}
+.mystory p{color:var(--ink);font-size:18px;margin-top:12px;line-height:1.85}
+.mystory p.lo{color:var(--mut)}
+.mystory .hard{background:#fff;border-right:4px solid var(--wine3);border-radius:12px;padding:14px 18px;font-weight:700}
+.mystory .sign{font-family:"Reem Kufi",Cairo,sans-serif;color:var(--wine2);font-size:22px;margin-top:16px}
+
+/* results */
+.results{background:var(--blush)}
+.results h2{text-align:center}
+.results .lead{text-align:center;margin-inline:auto}
+.rgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+.rc{background:#fff;border-radius:22px;padding:20px;box-shadow:0 12px 30px rgba(78,18,32,.08);display:flex;flex-direction:column;gap:12px}
+.rc .k{font-size:13px;font-weight:800;color:var(--gold)}
+.rc .num{font-size:clamp(20px,2.2vw,24px);color:var(--wine);line-height:1.45;font-weight:900}
+.rc .num bdi,.rc small bdi{white-space:nowrap;direction:ltr;unicode-bidi:isolate;color:var(--wine3)}
+.rc img{width:100%;border-radius:14px;border:1px solid var(--line)}
+.rc small{color:var(--mut);font-size:14px}
+.vids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:640px;margin:34px auto 0}
+.vid video{width:100%;aspect-ratio:9/16;object-fit:cover;background:#000;border-radius:20px;box-shadow:0 14px 34px rgba(78,18,32,.2)}
+.vid p{text-align:center;color:var(--mut);font-size:14.5px;margin-top:8px}
+.disc{text-align:center;color:var(--mut);font-size:13px;margin-top:22px}
+
+.faq details{border-bottom:1px solid var(--line);padding:16px 0;max-width:780px}
+.faq summary{cursor:pointer;font-weight:800;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:14px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--wine3);font-size:26px;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq details p{color:var(--mut);margin-top:6px}
+
+.final{text-align:center;color:#fff;background:radial-gradient(100% 120% at 50% 0%,#7A2236,#3E0E19)}
+.final h2{color:#fff}
+.final p{margin-inline:auto}
+footer{padding:24px 0;text-align:center;color:#C9A9A6;font-size:14px;background:#2E0A12}
+.sticky{display:none}
+
+@media(max-width:860px){
+  .hgrid{grid-template-columns:minmax(0,1fr);gap:34px}
+  .map{max-width:420px}
+  .reg{grid-template-columns:minmax(0,1fr)}
+  .fit{grid-template-columns:minmax(0,1fr)}
+  .road2::before{right:24px;transform:none}
+  .st{grid-template-columns:48px minmax(0,1fr);gap:14px}
+  .st .dot{grid-column:1}
+  .st:nth-child(odd) .card,.st:nth-child(even) .card{grid-column:2}
+  .dest{grid-template-columns:minmax(0,1fr)}
+  section{padding:54px 0}
+  .pill span{display:none}
+  body{padding-bottom:84px}
+  .sticky{display:block;position:fixed;bottom:0;right:0;left:0;z-index:70;background:var(--wine);border-top:1px solid rgba(201,163,94,.4);padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px))}
+  .sticky .btn{margin:0;width:100%}
+  .btn{width:100%}
+}
+@media(max-width:860px){
+  .mystory .in{grid-template-columns:minmax(0,1fr);gap:30px}
+  .mystory .ph{max-width:360px;margin-inline:auto;width:100%}
+  .rgrid{grid-template-columns:minmax(0,1fr);max-width:440px;margin-inline:auto}
+}
+@media(max-width:520px){
+  .vids{gap:10px}
+  .bub{width:270px}
+  .tag{font-size:11px;padding:6px 9px}
+  .tag small{font-size:10px}
+  .t-end{width:52%;padding:9px}
+  .pin{width:28px;height:28px;font-size:13px}
+}
+</style>
+</head>
+<body>
+
+<div class="top"><div class="pill">
+  <div class="brand">RIMA YAQUB</div>
+  <span>ورشة مجانية، الخميس 17.12</span>
+  <a class="pbtn" href="#reg">سجلي مجانًا</a>
+</div></div>
+
+<section class="hero">
+  <div class="wrap hgrid">
+    <div>
+      <span class="with"><img src="rima-white.jpg" alt="">ورشة <b>مجانية</b> مع ريما يعقوب</span>
+      <h1>خريطة الطريق <span class="gl">لكالندر مليان</span></h1>
+      <p class="sub">5 خطوات لحجوزات بتضاعف دخلك بدل ما تضاعف ساعات عملك</p>
+      <div class="when">
+        <span><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><b class="d-date">[التاريخ]</b></span>
+        <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><b class="d-time">[الساعة]</b></span>
+        <span><svg viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3"/></svg>لايف على Zoom</span>
+      </div>
+      <div class="cd" id="cd" hidden>
+        <div><b>--</b><span>يوم</span></div><div><b>--</b><span>ساعة</span></div><div><b>--</b><span>دقيقة</span></div><div><b>--</b><span>ثانية</span></div>
+      </div>
+      <a class="btn" href="#reg">سجلي مكانك مجانًا ←</a>
+    </div>
+
+    <div class="map" id="map" aria-label="خريطة: من كالندر نص فاضي، عبر 5 محطات، لكالندر مليان ودخل ثابت">
+      <svg viewBox="0 0 500 525" preserveAspectRatio="none" aria-hidden="true">
+        <g fill="none" stroke="#D9BFA6" stroke-width="1.2" opacity=".7">
+          <ellipse cx="120" cy="140" rx="70" ry="40"/><ellipse cx="120" cy="140" rx="45" ry="24"/>
+          <ellipse cx="390" cy="300" rx="80" ry="46"/><ellipse cx="390" cy="300" rx="52" ry="28"/>
+          <ellipse cx="150" cy="420" rx="60" ry="30"/>
+        </g>
+        <g stroke="#E3CDB7" stroke-width="1"><path d="M0 105H500M0 210H500M0 315H500M0 420H500M100 0V525M200 0V525M300 0V525M400 0V525"/></g>
+        <path id="rd-bg" class="roadbg" d="M440 495 C 330 505, 150 482, 150 432 S 385 392, 385 345 S 115 308, 125 262 S 340 238, 330 212 S 250 188, 205 190"/>
+        <path id="rd" class="road" d="M440 495 C 330 505, 150 482, 150 432 S 385 392, 385 345 S 115 308, 125 262 S 340 238, 330 212 S 250 188, 205 190"/>
+      </svg>
+      <div class="tag t-start">📍 اليوم<small>كالندر نص فاضي</small></div>
+      <div class="tag t-end">
+        <div class="h"><svg viewBox="0 0 24 24"><path d="M5 21V3h2v1h12l-3 5 3 5H7v7z"/></svg>الوجهة</div>
+        كالندر مليان ودخل ثابت
+        <div class="mini"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="inc"><i style="height:30%;animation-delay:.2s"></i><i style="height:45%;animation-delay:.35s"></i><i style="height:52%;animation-delay:.5s"></i><i style="height:68%;animation-delay:.65s"></i><i style="height:80%;animation-delay:.8s"></i><i style="height:96%;animation-delay:.95s"></i></div>
+      </div>
+      <div class="coins" style="left:42%;top:9%"><i></i><i></i><i></i><i></i></div>
+    </div>
+  </div>
+</section>
+
+<div class="band" id="reg">
+  <div class="wrap">
+    <h3>3 تفاصيل، ومكانك على الخريطة محجوز. <span class="gl">مجانًا.</span></h3>
+    <form id="regform" novalidate>
+      <div class="reg">
+        <input id="f-name" name="name" placeholder="الاسم" autocomplete="name" required>
+        <input id="f-phone" name="phone" type="tel" placeholder="التلفون (واتساب)" autocomplete="tel" required>
+        <input id="f-email" name="email" type="email" placeholder="الإيميل" autocomplete="email" required>
+        <button class="btn" type="submit">سجليني ←</button>
+      </div>
+      <label class="consent"><input type="checkbox" id="f-ok" checked> موافقة على استلام رابط الورشة ومحتوى من ريما يعقوب</label>
+      <div class="done">تم! مكانك محجوز 🌿<span class="dn">خطوة أخيرة: ادخلي لمجموعة الواتساب. رابط الزوم بينزل بالمجموعة يوم قبل الورشة أو بنفس اليوم.</span><a class="wa" href="https://chat.whatsapp.com/BeROC917dVs1b7bVCPoY0p" target="_blank" rel="noopener">ادخلي لمجموعة الواتساب ←</a></div>
+    </form>
+  </div>
+</div>
+
+<section class="mystory">
+  <div class="wrap in">
+    <div class="ph">
+      <img src="assets/rima-bio.jpg" alt="ريما يعقوب" loading="lazy">
+      <div class="badge"><div><b>15</b><span>سنة بعالم المحاسبة</span></div><div><b>7</b><span>سنين مرافقة</span></div></div>
+    </div>
+    <div>
+      <div class="eyb">قصتي</div>
+      <h2>بعرف شعور <span class="mk">الكالندر الفاضي</span></h2>
+      <p>لسنين كنت بشتغل 3 شغلات بنفس الوقت: محاسبة بوظيفة 150%، محاسبة مستقلة، ومدربة ببداية طريقي. وكنت أحاول أبني البزنس تبعي جنب الوظيفة.</p>
+      <p class="lo">النصيحة اللي كنت أسمعها دايمًا: "بس يصير عندك جمهور كبير، بتقدري تتركي الوظيفة". فعملت محتوى كل يوم، واشتغلت ببلاش حتى الناس تعرفني.</p>
+      <p class="hard">والنتيجة؟ يوم بدخل 100 دولار، ويوم ما بدخل ولا إشي. وبدل ما أقرب للاستقلالية، لقيت حالي بشتغل 4 شغلات حتى يكفي الدخل لآخر الشهر.</p>
+      <p>المشكلة ما كانت بالمجهود. ما كان عندي نموذج بزنس واضح، ولا نظام بيجيب زباين بشكل متكرر. لما وقفت ألاحق الجمهور وبنيت نظام، الدخل تضاعف ×10.</p>
+      <p>ومن هون اخترت طريقي: أرافق صاحبات وأصحاب بزنس الخدمات يبنوا نفس النظام، عشان ما حدا يضل يستنى الموسم الجاي. لأنه <span class="mk">البزنس بده استراتيجية ونظام.</span></p>
+      <div class="sign">ريما يعقوب</div>
+    </div>
+  </div>
+</section>
+
+<section class="results">
+  <div class="wrap">
+    <h2>شو صار لما <span class="mk">الطريق صار واضح</span></h2>
+    <p class="lead">رسايل حقيقية وصلتني من عملاء بالمرافقة.</p>
+    <div class="rgrid">
+      <div class="rc">
+        <div class="k">من جلسة لمسار</div>
+        <div class="num">من خدمة بـ <bdi>400 ₪</bdi> لمسار بـ <bdi>5,470 ₪</bdi></div>
+        <img src="assets/proof-10940.jpg" alt="محادثة واتساب: المسار اللي اشتروا 5470، أول 10,940" loading="lazy">
+        <small>وأول مبيعات من المسار: <bdi>10,940 ₪</bdi></small>
+      </div>
+      <div class="rc">
+        <div class="k">مركز علاجات</div>
+        <div class="num">من معدل <bdi>7,183 ₪</bdi> بالشهر لـ <bdi>27,700 ₪</bdi></div>
+        <img src="assets/proof-center-month2.jpg" alt="رسالة واتساب: 27,700 هاد الشهر، هاد الشهر الثاني" loading="lazy">
+        <small>الشهر الثاني بالمرافقة. بدون أجهزة جديدة.</small>
+      </div>
+      <div class="rc">
+        <div class="k">مقابلة بيع</div>
+        <div class="num">بيعة بـ <bdi>15,000 ₪</bdi> من مقابلة أولى</div>
+        <img src="assets/proof-15000.jpeg" alt="رسالة واتساب: سكرت بيعة ب 15,000 الف من مقابلة اولى" loading="lazy">
+        <small>"بدون ضغط ولا حاولت أقنع"</small>
+      </div>
+    </div>
+    <div class="vids">
+      <div class="vid"><video controls preload="none" poster="assets/poster-norsen.jpg" playsinline><source src="assets/norsen.mp4" type="video/mp4"></video><p>صاحبة مركز</p></div>
+      <div class="vid"><video controls preload="none" poster="assets/poster-ibtisam.jpg" playsinline><source src="assets/ibtisam.mp4" type="video/mp4"></video><p>مستشارة</p></div>
+    </div>
+    <p class="disc">النتائج بتختلف من بزنس لبزنس وبتعتمد على التنفيذ.</p>
+  </div>
+</section>
+
+<section class="mirror">
+  <div class="wrap">
+    <h2>شهر مليان.. <span class="mk">وشهر فاضي؟</span></h2>
+    <p class="lead">بتشتغلي منيح، الزبائن بيطلعوا مبسوطين، بس ما بتعرفي الشهر الجاي كيف رح يكون. وبفترة الأعياد بيفضى أكثر.</p>
+    <div class="months">
+      <div class="mo"><b>أكتوبر</b><small>مليان</small><div class="g"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div></div>
+      <div class="mo"><b>نوفمبر</b><small>نص نص</small><div class="g"><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i></div></div>
+      <div class="mo"><b>ديسمبر</b><small>فاضي</small><div class="g"><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i></div></div>
+      <div class="mo"><b>يناير</b><small>بإيدك</small><div class="g"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+    </div>
+    <div class="punch">الكالندر المليان مش صدفة.<em>بيجي من خطوات واضحة بتتكرر كل شهر. ولما الطريق واضح، ما بتستني الموسم يعدي.</em></div>
+  </div>
+</section>
+
+<section class="steps">
+  <div class="wrap">
+    <h2>الطريق: <span class="mk">5 محطات</span> بلقاء واحد</h2>
+    <p class="lead">لايف على الزوم، ومنمشي عليها وحدة وحدة. جهزي دفتر.</p>
+    <div class="road2">
+      <div class="st"><div class="dot"><b>1</b></div><div class="card"><div class="k">المحطة الأولى</div><h3>البوصلة</h3><p>المحطة اللي بتحدد كل اللي بعدها.</p></div></div>
+      <div class="st"><div class="dot"><b>2</b></div><div class="card"><div class="k">المحطة الثانية</div><h3>بوابة الـ"نعم"</h3><p>ليش في زبائن بيحجزوا من أول رسالة.</p></div></div>
+      <div class="st"><div class="dot"><b>3</b></div><div class="card"><div class="k">المحطة الثالثة</div><h3>الجسر</h3><p>الفرق بين موعد واحد وكالندر مليان.</p></div></div>
+      <div class="st"><div class="dot"><b>4</b></div><div class="card"><div class="k">المحطة الرابعة</div><h3>المفترق</h3><p>اللحظة اللي فيها أغلب الحجوزات بتضيع.</p></div></div>
+      <div class="st"><div class="dot"><b>5</b></div><div class="card"><div class="k">المحطة الخامسة</div><h3>الكنز المخفي</h3><p>حجوزات أقرب إلك مما بتتوقعي.</p></div></div>
+    </div>
+    <div class="dest">
+      <div>
+        <div class="flag">🏁 الوجهة</div>
+        <h3>كالندر مليان ودخل ثابت</h3>
+        <p>مش موسم حلو وموسم صعب. خطوات بتتكرر كل شهر، والحجوزات بتيجي منها.</p>
+      </div>
+      <div class="vis">
+        <div class="mini"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="inc" style="height:44px"><i style="height:35%"></i><i style="height:42%"></i><i style="height:55%"></i><i style="height:63%"></i><i style="height:78%"></i><i style="height:92%"></i></div>
+        <div class="vl"><span>الحجوزات</span><span>الدخل</span></div>
+      </div>
+    </div>
+    <div class="fit">
+      <div class="fbox"><h3>مناسب إلك إذا</h3><ul>
+        <li>عندك خدمة، عيادة، استوديو أو مركز.</li>
+        <li>عندك زبائن، بس الحجوزات مش ثابتة.</li>
+        <li>بدك تدخلي السنة الجديدة بكالندر أوضح.</li>
+      </ul></div>
+      <div class="fbox no"><h3>مش مناسب إذا</h3><ul>
+        <li>بتبيعي منتجات.</li>
+        <li>لسا بتدوري على فكرة أو بدون خبرة بمجالك.</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="proofs">
+  <div class="wrap"><h2>من صاحبات بزنس <span class="mk">رافقتهن ريما</span></h2></div>
+  <div class="mq" id="mq"></div>
+</section>
+
+<section class="faq">
+  <div class="wrap">
+    <h2>أسئلة سريعة</h2>
+    <details><summary>كم بيكلف؟</summary><p>الورشة مجانية.</p></details>
+    <details><summary>وين بوصلني رابط الزوم؟</summary><p>بمجموعة الواتساب، يوم قبل الورشة أو بنفس اليوم. بعد التسجيل بتدخلي للمجموعة مباشرة.</p></details>
+    <details><summary>شو بحتاج؟</summary><p>Zoom على الموبايل أو اللابتوب، دفتر، وساعة صافية.</p></details>
+    <details><summary>أنا ساكنة بالخليج، بيناسبني؟</summary><p>اللقاء أونلاين. الساعة <bdi class="d-uae">[..]</bdi> بتوقيت الإمارات.</p></details>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>الخريطة جاهزة.<br><span class="gl">ناقصك إنتِ.</span></h2>
+    <p class="lead" style="color:#EBCFCB"><span class="d-date">[التاريخ]</span>، الساعة <span class="d-time">[الساعة]</span>، لايف على Zoom</p>
+    <a class="btn" href="#reg">سجلي مكانك مجانًا ←</a>
+  </div>
+</section>
+
+<footer>ريما يعقوب، مدربة ومستشارة أعمال</footer>
+<div class="sticky"><a class="btn" href="#reg">سجلي مكانك مجانًا ←</a></div>
+
+<script>
+{
+/* ===== כל הפרטים כאן. שינוי תאריך = שינוי רק בקטע הזה ===== */
+const EVENT = {
+  date: 'الخميس 17.12',
+  time: '19:00 القدس',
+  uae: '21:00',
+  start: new Date(Date.UTC(2026, 11, 17, 17, 0)),   // 19:00 ירושלים
+  webhook: '',     // Inbound Webhook של אסטרונאוט (GHL). ריק = טיוטה
+  group: 'https://chat.whatsapp.com/BeROC917dVs1b7bVCPoY0p'   // קבוצת הוואטסאפ: מעבר אוטומטי אחרי ההרשמה
+};
+/* ציטוטים אמיתיים מוואטסאפ, מילה במילה (קיצור בלבד) */
+const QUOTES = [
+  'علمتيني اسعر اعلى بسبب مهنيتي وتعبي عحالي <u>واوقف اعتذر لنفسي واقدر حالي صح</u>',
+  'كل كلمه بالاستشاره <u>ضوت على اشي مهم</u> لي يساعد البزنيس يطور ويكبر',
+  'معك قدرت اشوف الصورة بنظرة وساع ومن بعيد.. <u>قدرنا نعرف الارقام وحددنا اهداف ورسمنا خطة</u>',
+  'مجبورة اقلك انه <u>كثير فادني</u>.. في اشياء كنت اعرفها وفي اشياء لا'
+];
+const set = (sel, v) => document.querySelectorAll(sel).forEach(el => { el.textContent = v; });
+set('.d-date', EVENT.date);
+set('.d-time', EVENT.time);
+set('.d-uae', EVENT.uae);
+
+/* 5 pins along the road */
+const map = document.getElementById('map'), rd = document.getElementById('rd');
+const placePins = () => {
+  map.querySelectorAll('.pin').forEach(p => p.remove());
+  const L = rd.getTotalLength(), W = map.clientWidth / 500, H = map.clientHeight / 525;
+  [0.1, 0.3, 0.5, 0.7, 0.9].forEach((f, i) => {
+    const pt = rd.getPointAtLength(L * f), el = document.createElement('div');
+    el.className = 'pin'; el.textContent = i + 1;
+    el.style.left = (pt.x * W) + 'px'; el.style.top = (pt.y * H) + 'px';
+    el.style.animationDelay = (0.25 * i + 0.2) + 's';
+    map.appendChild(el);
+  });
+};
+placePins(); addEventListener('resize', placePins);
+
+const bub = q => '<div class="bub"><div class="who"><i></i>صاحبة بزنس</div>' + q + '</div>';
+const row = QUOTES.map(bub).join('');
+document.getElementById('mq').innerHTML = row + row + row + row;
+
+const cd = document.getElementById('cd');
+if (EVENT.start.getTime() > Date.now()) {
+  cd.hidden = false;
+  const b = cd.querySelectorAll('b'), target = EVENT.start.getTime();
+  const pad = n => (n < 10 ? '0' : '') + n;
+  const tick = () => {
+    const d = Math.max(0, target - Date.now());
+    [Math.floor(d / 864e5), Math.floor(d % 864e5 / 36e5), Math.floor(d % 36e5 / 6e4), Math.floor(d % 6e4 / 1e3)].forEach((x, i) => { b[i].textContent = pad(x); });
+  };
+  tick(); setInterval(tick, 1000);
+}
+
+const form = document.getElementById('regform');
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  const v = id => document.getElementById(id).value.trim();
+  const data = { name: v('f-name'), phone: v('f-phone'), email: v('f-email'), consent: document.getElementById('f-ok').checked, source: 'workshop-calendar-17-12', utm: location.search };
+  if (!data.name || !data.phone || !/^\S+@\S+\.\S+$/.test(data.email)) {
+    form.querySelectorAll('input[required]').forEach(i => { i.style.borderColor = i.value.trim() ? '' : '#8A2C40'; });
+    return;
+  }
+  if (EVENT.webhook) {
+    try { await fetch(EVENT.webhook, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) }); } catch (err) {}
+  }
+  try { fbq('track', 'Lead'); } catch (err) {}
+  form.classList.add('sent');
+  if (EVENT.group) setTimeout(() => { location.href = EVENT.group; }, 2500);
+});
+}
+</script>
+</body>
+</html>
